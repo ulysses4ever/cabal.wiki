@@ -1,4 +1,4 @@
-The guide is built with Sphinx -- a Python app. Unfortunately, there's a python dependency (`sphinx-jsonschema`) that is not in `nixpkgs` currently (June 2022). So, a havier approach is needed.
+The guide is built with Sphinx -- a Python app. Unfortunately, there's a python dependency (`sphinx-jsonschema`) that is not in `nixpkgs` currently (June 2022). So, a havier approach than a simple `nix-shell -p` is needed.
 
 **shell.nix**
 ```nix
