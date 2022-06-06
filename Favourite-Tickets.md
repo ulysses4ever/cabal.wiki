@@ -1,6 +1,6 @@
 ## Unsorted
 
-* [#8186: New constraint formall installed](https://github.com/haskell/cabal/issues/8186)
+* [#8186: New constraint form `all installed`](https://github.com/haskell/cabal/issues/8186)
 
 ## UI/UX
 
