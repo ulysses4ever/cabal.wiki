@@ -1,3 +1,7 @@
+## Unsorted
+
+* [#8186: New constraint formall installed](https://github.com/haskell/cabal/issues/8186)
+
 ## UI/UX
 
 *  [#7993: Dependency resolution errors due to non-upgradeable packages should refer to compiler version][t7993]
