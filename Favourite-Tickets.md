@@ -1,6 +1,7 @@
 ## Unsorted
 
 * [#8186: New constraint form `all installed`](https://github.com/haskell/cabal/issues/8186)
+  - [Docs on `installed`](https://cabal.readthedocs.io/en/latest/setup-commands.html?highlight=installed#cmdoption-runhaskell-Setup.hs-configure-constraint) (very sparse)
 
 ## UI/UX
 
