@@ -9,7 +9,7 @@ let
   }) {};
 in
 mach-nix.mkPythonShell {
-  requirements = builtins.readFile ./doc/requirements.in;
+  requirements = builtins.readFile ./doc/requirements.txt;
 }
 ```
 
