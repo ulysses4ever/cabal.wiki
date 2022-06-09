@@ -7,7 +7,7 @@
 
 * [#7993: Dependency resolution errors due to non-upgradeable packages should refer to compiler version][t7993]
 
-* [#7813: Misspelled user-flags (-f) are silently ignored #7813 ][t7813]
+* [#7813: Misspelled user-flags (-f) are silently ignored][t7813]
 
 * [#8003: prefix the name of the component before all output lines from building that component](https://github.com/haskell/cabal/issues/8003)
 
