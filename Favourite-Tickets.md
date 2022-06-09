@@ -15,6 +15,8 @@
 
 * [#8093: Fix splitArgs function][pr8093]
 
+* [#7104: drop “>=“ in CabalSpecV1_18 in checkCabalVersion](https://github.com/haskell/cabal/pull/7104)
+
 [t7993]: https://github.com/haskell/cabal/issues/7993
 [pr8093]: https://github.com/haskell/cabal/pull/8093
 [t7813]: https://github.com/haskell/cabal/issues/7813
