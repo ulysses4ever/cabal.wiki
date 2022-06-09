@@ -14,6 +14,7 @@
 ## "Mostly done" but abandoned
 
 * [#8093: Fix splitArgs function][pr8093]
+  - need to adapt quickcheck test to not generate now-invalid strings with single quotes
 
 * [#7104: drop “>=“ in CabalSpecV1_18 in checkCabalVersion](https://github.com/haskell/cabal/pull/7104)
 
