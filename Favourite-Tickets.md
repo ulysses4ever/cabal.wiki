@@ -3,6 +3,8 @@
 * [#8186: New constraint form `all installed`](https://github.com/haskell/cabal/issues/8186)
   - [Docs on `installed`](https://cabal.readthedocs.io/en/latest/setup-commands.html?highlight=installed#cmdoption-runhaskell-Setup.hs-configure-constraint) (very sparse)
 
+* [#5901: cabal new-build doesn't produce logs for local packages](https://github.com/haskell/cabal/issues/5901)
+
 ## UI/UX
 
 * [#7993: Dependency resolution errors due to non-upgradeable packages should refer to compiler version][t7993]
@@ -16,7 +18,7 @@
 * [#8093: Fix splitArgs function][pr8093]
   - need to adapt quickcheck test to not generate now-invalid strings with single quotes
 
-* [#7104: drop “>=“ in CabalSpecV1_18 in checkCabalVersion](https://github.com/haskell/cabal/pull/7104)
+* ~~[#7104: drop “>=“ in CabalSpecV1_18 in checkCabalVersion](https://github.com/haskell/cabal/pull/7104)~~
 
 [t7993]: https://github.com/haskell/cabal/issues/7993
 [pr8093]: https://github.com/haskell/cabal/pull/8093
