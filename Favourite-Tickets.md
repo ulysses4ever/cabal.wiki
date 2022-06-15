@@ -7,6 +7,8 @@
 
 ## UI/UX
 
+* [#6732: foo,bar} /= {foo, bar}, parse of field 'packages' failed](https://github.com/haskell/cabal/issues/6732)
+
 * [#7993: Dependency resolution errors due to non-upgradeable packages should refer to compiler version][t7993]
 
 * [#7813: Misspelled user-flags (-f) are silently ignored][t7813]
