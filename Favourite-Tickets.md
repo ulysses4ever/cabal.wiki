@@ -7,6 +7,8 @@
 
 ## UI/UX
 
+* [#7462: Feature request: enable --enable-documentation by default](https://github.com/haskell/cabal/issues/7462)
+
 * [#6732: foo,bar} /= {foo, bar}, parse of field 'packages' failed](https://github.com/haskell/cabal/issues/6732)
 
 * [#7993: Dependency resolution errors due to non-upgradeable packages should refer to compiler version][t7993]
