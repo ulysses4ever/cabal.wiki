@@ -19,6 +19,9 @@
 
 ## "Mostly done" but abandoned
 
+* [PR 7396: Improve error message when multiple .cabal files are in the same directory ](https://github.com/haskell/cabal/pull/7396)
+  - needs integration test (?)
+
 * [#8093: Fix splitArgs function][pr8093]
   - need to adapt quickcheck test to not generate now-invalid strings with single quotes
 
