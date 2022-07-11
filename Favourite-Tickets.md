@@ -5,6 +5,8 @@
 
 * [#5901: cabal new-build doesn't produce logs for local packages](https://github.com/haskell/cabal/issues/5901)
 
+* [#2146: allow "upload" to local repository](https://github.com/haskell/cabal/issues/2146)
+
 ## UI/UX
 
 * [#7462: Feature request: enable --enable-documentation by default](https://github.com/haskell/cabal/issues/7462)
@@ -16,6 +18,8 @@
 * [#7813: Misspelled user-flags (-f) are silently ignored][t7813]
 
 * [#8003: prefix the name of the component before all output lines from building that component](https://github.com/haskell/cabal/issues/8003)
+
+* [#5079: new-test should imply --enable-tests](https://github.com/haskell/cabal/issues/5079)
 
 ## "Mostly done" but abandoned
 
