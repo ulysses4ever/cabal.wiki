@@ -1,4 +1,8 @@
 
+### Cabal check for outdated deps
+
+- https://github.com/haskell/cabal/issues/1751#issuecomment-1037574800 (can be decided by `cabal outdated`)
+
 ### Cabal doctest 
 
 - https://github.com/haskell/cabal/pull/7688
